@@ -64,7 +64,7 @@ class Particles {
 // Funzione che aggiorna il countdown
 function updateCountdown() {
     const now = new Date().getTime(); // Ottieni l'orario attuale
-    const nextYear = new Date("Dec 31, 2025 23:59:59").getTime(); // Imposta l'orario di Capodanno
+    const nextYear = new Date("Dec 31, 2026 23:59:59").getTime(); // Imposta l'orario di Capodanno
     const gap = nextYear - now; // Calcola la differenza
 
     const second = 1000, minute = second * 60, hour = minute * 60, day = hour * 24;
