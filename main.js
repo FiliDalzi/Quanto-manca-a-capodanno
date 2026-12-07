@@ -64,7 +64,7 @@ class Particles {
 
 function updateCountdown() {
     const now = new Date().getTime();
-    const nextYear = new Date("Dec 31, 2026 00:00:00").getTime();
+    const nextYear = new Date("Dec 31, 2026 23:59:59").getTime();
     const gap = nextYear - now;
 
     const second = 1000, minute = second * 60, hour = minute * 60, day = hour * 24;
